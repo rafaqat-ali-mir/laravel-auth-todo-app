@@ -1,0 +1,66 @@
+# Laravel Auth & Todo Application
+
+A learning-based Laravel project focused on understanding core PHP and Laravel concepts.
+This project was assigned by a Team Lead to strengthen backend development fundamentals.
+
+---
+
+## 🚀 Tech Stack
+- PHP 8+
+- Laravel
+- MySQL
+- Blade Templates
+- HTML / CSS / JavaScript
+
+---
+
+## ✨ Features
+- User Registration & Login
+- Authentication using Laravel
+- Todo List (Create, Read, Update, Delete)
+- Form validation
+- MVC architecture
+- Database migrations
+
+---
+
+## 📚 Learning Objectives
+- Understanding Laravel folder structure
+- MVC (Model, View, Controller) pattern
+- Authentication flow
+- Eloquent ORM basics
+- Routing & controllers
+- Validation and middleware concepts
+
+---
+
+## 🛠 Installation & Setup
+1. Clone the repository
+2. Run `composer install`
+3. Run `npm install`
+4. Copy `.env.example` to `.env`
+5. Generate app key:
+
+php artisan key:generate
+
+6. Configure database in `.env`
+7. Run migrations:
+
+php artisan migrate
+
+8. Start the server:
+
+php artisan serve
+
+
+---
+
+## 🧠 Notes
+This project is intended for learning purposes and demonstrates foundational Laravel
+and PHP backend concepts rather than production-level optimizations.
+
+---
+
+## 👨‍💻 Author
+**Mir Rafaqat Ali**  
+Learning Laravel & Backend Development
